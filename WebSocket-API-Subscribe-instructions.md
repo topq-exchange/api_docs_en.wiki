@@ -30,7 +30,7 @@ WebSocket protocol is a new network protocol based on TCP. It realizes the full 
 |Market Tickers|ALL_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to the 24-hour Ticker data for all symbols|
 |Market Tickers-single-market|$marketId_TRADE_STATISTIC_24H |ADD/DEL|Subscribe to a single symbol of 24-hour Ticker data based on the market id|
 
-* $marketId:  marketId, which can be obtained from API: [getWebById]()
+* $marketId:  marketId, which can be obtained from API: [getWebById](https://github.com/topq-exchange/api_docs_en/wiki/REST_api_reference#interface-description-get-market-list)
 * $klineType: K line period, optional value: 1M, 5M, 15M, 30M, 1H, 1D.
 * $symbol：symbol, the name of the symbol corresponding to marketId, such as BTC_USDT...
 ### Technical support
