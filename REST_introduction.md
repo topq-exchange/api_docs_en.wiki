@@ -25,4 +25,4 @@ TopQ provides users with a complete set of API, can help users quickly access to
 * Support all TopQ transactions on the site of the trading pair, on the new token to maintain synchronization with the site.
 
 #### 4.Technical support:
-* Technology discussion group: [telegram](https://t.me/api_bw_com) (please specify uid and programming language when adding groups), we will try our best to help you answer questions.
+* Technology discussion group: [telegram](https://www.topliq.com/static/img/telegram.860db94.png) (please specify uid and programming language when adding groups), we will try our best to help you answer questions.
