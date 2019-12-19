@@ -586,9 +586,9 @@ Memo format, such as EOS
 {
     "datas":{
         "isMemo":true,                                // Memo format false: no, true: yes
-        "address":"bweosdeposit_787928102918558272",  // Deposit address
+        "address":"eosdeposit_787928102918558272",  // Deposit address
         "memo":"787928102918558272",                  // Token memo
-        "account":"bweosdeposit"                      // Token account
+        "account":"eosdeposit"                      // Token account
     },
     "resMsg":{
         "message":"success !",
@@ -642,7 +642,7 @@ Non-memo format, such as: BTC
                 "amount":"54.753589700000000000",                    // Deposit amount
                 "txId":"INNER_SYSTEM_TRANSFER_1198941",              // Trading ID
                 "confirmTimes":0,                                    // Confirmation number
-                "depositAddress":"bweosdeposit_787928102918558272",  // Deposit address
+                "depositAddress":"eosdeposit_787928102918558272",  // Deposit address
                 "createTime":"2019-09-02 20:36:08.0",                // Deposit time
                 "status":1,                                          // Deposit status, 0: not received, 1: received
                 "currencyTypeId":7                                   // Token ID
