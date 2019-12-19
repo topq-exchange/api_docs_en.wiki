@@ -34,4 +34,4 @@ WebSocket protocol is a new network protocol based on TCP. It realizes the full 
 * $klineType: K line period, optional value: 1M, 5M, 15M, 30M, 1H, 1D.
 * $symbol：symbol, the name of the symbol corresponding to marketId, such as BTC_USDT...
 ### Technical support
-* Technology discussion group: [telegram](https://t.me/api_bw_com)  (please specify uid and programming language when adding groups), we will try our best to help you answer questions.
+* Technology discussion group: [telegram](https://www.topliq.com/static/img/telegram.860db94.png)  (please specify uid and programming language when adding groups), we will try our best to help you answer questions.
